@@ -29,7 +29,7 @@ jobs:
             - name: creating directory for test results
               run: mkdir -p TestResults
             - name: running Tests
-              run : npm run test -- --run --reporter=junit --OutputFile=TestResults/test-results.xml
+              run : npm run test -- --run --reporter=junit --outputFile=TestResults/test-results.xml
             - name: Publish test results
               if: always()
               uses: EnricoMi/publish-unit-test-result-action@v2
