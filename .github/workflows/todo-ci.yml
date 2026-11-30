@@ -11,24 +11,19 @@ permissions:
     security-events: write
     pull-requests: write
 
-env:
-  APP_NAME: "TO-DO_APPLICATION"
-
 
 jobs:
     build:
         runs-on: ubuntu-latest
-        environment: Env_Level_Var 
+        environment: Env_Secret
         steps:
-
+      
             - name: checking out files.
               uses: actions/checkout@v4
-            - name: printing environment variable
-              run: echo "$APP_NAME"
-            - name: printing Environmental variable
-              run: echo "$vars.ENV_VARIABLE" 
-            - name: printing Repository variable
-              run: echo "$vars.REPO_VAR"
+            - name: printing environment secret
+              run: echo "${{ secrets.ENV_SECRET  }}"
+            - name: printing Repository secret
+              run: echo "${{  secrets.ORG_SECRET }}"
             # - name: setting up node version
             #   uses: actions/setup-node@v4
             #   with:
