@@ -26,9 +26,9 @@ jobs:
             - name: printing environment variable
               run: echo "$env.APP_NAME"
             - name: printing Environmental variable
-              run: echo "$ENV_VARIABLE" 
+              run: echo "${{ vars.ENV_VARIABLE }}" 
             - name: printing Repository variable
-              run: echo "$REPO_VAR"
+              run: echo "${{ vars.REPO_VAR }}"
             # - name: setting up node version
             #   uses: actions/setup-node@v4
             #   with:
