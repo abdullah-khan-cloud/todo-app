@@ -13,18 +13,18 @@ permissions:
 
 env:
   APP_NAME: "TO-DO_APPLICATION"
-    
 
 
 jobs:
     build:
         runs-on: ubuntu-latest
+        environment: Env_Level_Var 
         steps:
 
             - name: checking out files.
               uses: actions/checkout@v4
             - name: printing environment variable
-              run: echo "$env.APP_NAME"
+              run: echo "$APP_NAME"
             - name: printing Environmental variable
               run: echo "${{ vars.ENV_VARIABLE }}" 
             - name: printing Repository variable
