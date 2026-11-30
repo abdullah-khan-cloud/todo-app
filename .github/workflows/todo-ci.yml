@@ -15,15 +15,13 @@ permissions:
 jobs:
     build:
         runs-on: ubuntu-latest
-        environment: Env_Secret
+        
         steps:
       
             - name: checking out files.
               uses: actions/checkout@v4
             - name: printing environment secret
-              run: echo "${{ secrets.ENV_SECRET  }}"
-            - name: printing Repository secret
-              run: echo "${{  secrets.ORG_SECRET }}"
+              run: echo "${{ github.repository  }}"
             # - name: setting up node version
             #   uses: actions/setup-node@v4
             #   with:
