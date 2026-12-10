@@ -7,5 +7,7 @@ on:
 jobs: 
     build:
        uses: abdullah-khan-cloud/demo_reusable/.github/workflows/reusable.yml@main
+       with:
+           node-version: '22'
        secrets:
            SONAR_TOKEN: ${{secrets.SONAR_TOKEN}}
