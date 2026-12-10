@@ -7,6 +7,11 @@ on:
 jobs: 
     build:
        uses: abdullah-khan-cloud/demo_reusable/.github/workflows/reusable.yml@main
+       permissions: 
+            contents: read
+            checks: write
+            security-events: write
+            pull-requests: write
        with:
            node-version: '22'
        secrets:
